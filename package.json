@@ -14,7 +14,7 @@
     "@modelcontextprotocol/server": "^2.5.0",
     "@types/node": "^22.20.8",
     "esbuild": "0.28.2",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "wasmoon": "1.16.0",
     "zod": "^4.6.7"
   },
