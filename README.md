@@ -22,12 +22,12 @@ Everything runs on your machine: the plugin talks to Cheat Engine through a loca
 
 ## Installation
 
-1. In Claude Code:
+1. In a terminal (not inside Claude Code):
    ```
-   /plugin marketplace add djethino/asymptomatik-claude-plugins
-   /plugin install asymptomatik-cheatengine@asymptomatik
+   claude plugin marketplace add djethino/asymptomatik-claude-plugins
+   claude plugin install asymptomatik-cheatengine@asymptomatik
    ```
-   Restart Claude Code.
+   Or inside Claude Code, with the `/plugin` menu: add the marketplace `djethino/asymptomatik-claude-plugins` in **Marketplaces**, then pick the plugin in **Discover**. Then restart Claude Code.
 2. Install the Cheat Engine side, once:
    ```
    /ce-install
@@ -35,6 +35,17 @@ Everything runs on your machine: the plugin talks to Cheat Engine through a loca
    It finds Cheat Engine (registry or Program Files) and writes a small loader into its `autorun` folder. A Windows administrator prompt appears if that folder is not writable.
 3. Restart Cheat Engine. Its main window now has an **MCP** menu and a status label.
 4. Ask Claude to check: "ce_status" — it should say `Connected: Lua 5.3 - CE 7.7 ...` and `loader installed`.
+
+### Update
+
+In a terminal:
+
+```
+claude plugin marketplace update asymptomatik
+claude plugin update asymptomatik-cheatengine@asymptomatik
+```
+
+Or in the `/plugin` menu: **Installed**, then the plugin, then **Update now**. Then restart Claude Code.
 
 Updates of the plugin reach Cheat Engine by themselves: the loader runs a per-user copy of the CE script (`%LOCALAPPDATA%\cheatengine-mcp\`) that the plugin refreshes at every start. A running Cheat Engine keeps the script it started with: `ce_status` says when it runs an older copy, and `ce_restart` restarts it. `/ce-install` is only needed again if `ce_status` reports the loader as missing or outdated.
 
