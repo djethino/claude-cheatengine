@@ -119,6 +119,10 @@ The MCP server (`dist/index.js`, Node.js, no runtime dependency; MCP TypeScript 
 
 Development: `npm run build` (type check + bundle; `dist/` is committed because Claude Code does not build plugins), `npm test` (offline, against a fake Cheat Engine that runs the generated Lua in a real Lua interpreter).
 
+## Ecosystem
+
+Published in the [asymptomatik](https://github.com/djethino/asymptomatik-claude-plugins) marketplace, with [asymptomatik-souvenir](https://asymptomatik.com/souvenir), a memory across sessions for Claude Code. See also ASymptOmatik's [open-source tools](https://asymptomatik.com/open-source) and applications on [asymptomatik.com](https://asymptomatik.com).
+
 ## License
 
 MIT — Copyright (c) 2025 ASymptOmatik
